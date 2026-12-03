@@ -45,7 +45,7 @@ Kaviya-Portfolio/
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/mitsuga/Kaviya-s-Portfolio
    ```
 
 2. Open the project folder in Visual Studio Code.
